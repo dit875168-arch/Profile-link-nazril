@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nazril Ilham — Pelajar & Calon Web Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="grain"></div>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#top" class="mark">NI</a>
+    <nav class="nav">
+      <a href="#tentang">Tentang</a>
+      <a href="#galeri">Galeri</a>
+      <a href="#kontak">Kontak</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero wrap">
+    <div class="hero-text">
+      <p class="eyebrow">Pelajar &middot; Calon Web Developer</p>
+      <h1 class="hero-name">Nazril<br>Ilham</h1>
+      <p class="hero-bio">
+        Sedang menempuh pendidikan di SMK Takhasus Al-Qur'an, Wonosobo —
+        memadukan hafalan Qur'an dengan ketertarikan pada dunia kode.
+        Sedang belajar merangkai HTML, CSS, dan JavaScript untuk membangun
+        hal-hal di web.
+      </p>
+      <div class="hero-actions">
+        <a href="#tentang" class="btn btn-primary">Kenali saya</a>
+        <a href="#galeri" class="btn btn-ghost">Lihat galeri</a>
+      </div>
+    </div>
+
+    <div class="hero-photo">
+      <div class="photo-ring" id="photoDrop">
+        <img id="profileImg" src="" alt="Foto profil Nazril Ilham" hidden>
+        <div class="photo-placeholder" id="photoPlaceholder">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+            <circle cx="12" cy="8" r="3.4"/>
+            <path d="M4.5 20c1.6-3.6 4.3-5.4 7.5-5.4s5.9 1.8 7.5 5.4"/>
+          </svg>
+          <span>Unggah foto</span>
+        </div>
+        <input type="file" id="photoInput" accept="image/*" hidden>
+      </div>
+      <button class="photo-remove" id="photoRemove" hidden>Hapus foto</button>
+    </div>
+  </section>
+
+  <!-- IDENTITY / ABOUT -->
+  <section class="identity wrap" id="tentang">
+    <p class="eyebrow">identitas.js</p>
+    <h2 class="section-title">Tentang saya</h2>
+
+    <div class="code-card">
+      <div class="code-topbar">
+        <span class="dot dot-r"></span><span class="dot dot-y"></span><span class="dot dot-g"></span>
+        <span class="code-filename">identitas.js</span>
+      </div>
+      <pre class="code-body"><code><span class="tok-kw">const</span> <span class="tok-var">identitas</span> <span class="tok-punc">=</span> <span class="tok-punc">{</span>
+  <span class="tok-key">nama</span><span class="tok-punc">:</span> <span class="tok-str">"Nazril Ilham"</span><span class="tok-punc">,</span>
+  <span class="tok-key">sekolah</span><span class="tok-punc">:</span> <span class="tok-str">"SMK Takhasus Al-Qur'an, Wonosobo"</span><span class="tok-punc">,</span>
+  <span class="tok-key">status</span><span class="tok-punc">:</span> <span class="tok-str">"Pelajar"</span><span class="tok-punc">,</span>
+  <span class="tok-key">citaCita</span><span class="tok-punc">:</span> <span class="tok-str">"Web Developer"</span><span class="tok-punc">,</span>
+  <span class="tok-key">sedangBelajar</span><span class="tok-punc">:</span> <span class="tok-punc">[</span><span class="tok-str">"HTML"</span><span class="tok-punc">,</span> <span class="tok-str">"CSS"</span><span class="tok-punc">,</span> <span class="tok-str">"JavaScript"</span><span class="tok-punc">]</span><span class="tok-punc">,</span>
+<span class="tok-punc">}</span><span class="cursor-blink">_</span></code></pre>
+    </div>
+
+    <div class="fact-grid">
+      <div class="fact-card">
+        <span class="fact-label">Lokasi</span>
+        <span class="fact-value">Wonosobo, Jawa Tengah</span>
+      </div>
+      <div class="fact-card">
+        <span class="fact-label">Pendidikan</span>
+        <span class="fact-value">SMK Takhasus Al-Qur'an</span>
+      </div>
+      <div class="fact-card">
+        <span class="fact-label">Fokus saat ini</span>
+        <span class="fact-value">Dasar-dasar web development</span>
+      </div>
+      <div class="fact-card">
+        <span class="fact-label">Nilai yang dipegang</span>
+        <span class="fact-value">Konsistensi &amp; ketelitian</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="gallery wrap" id="galeri">
+    <div class="gallery-head">
+      <div>
+        <p class="eyebrow">Galeri</p>
+        <h2 class="section-title">Momen &amp; kenangan</h2>
+      </div>
+      <label class="btn btn-primary btn-upload">
+        Tambah foto
+        <input type="file" id="galleryInput" accept="image/*" multiple hidden>
+      </label>
+    </div>
+
+    <div class="gallery-grid" id="galleryGrid">
+      <!-- photo items injected by script.js -->
+    </div>
+
+    <p class="gallery-empty" id="galleryEmpty">Belum ada foto. Klik "Tambah foto" untuk mulai mengisi galeri.</p>
+  </section>
+
+</main>
+
+<footer class="site-footer" id="kontak">
+  <div class="wrap footer-inner">
+    <p class="footer-name">Nazril Ilham</p>
+    <p class="footer-note">Dibuat sambil belajar HTML, CSS &amp; JavaScript.</p>
+  </div>
+</footer>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox" hidden>
+  <button class="lightbox-close" id="lightboxClose" aria-label="Tutup">&times;</button>
+  <img id="lightboxImg" src="" alt="Foto diperbesar">
+  <button class="lightbox-delete" id="lightboxDelete">Hapus foto ini</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
